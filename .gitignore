@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.venv/
+.env
+# Personal data and local records: never upload
+proofs/
+gps_log/
+audit_log/
+# Car photos are downloaded on first start
+web/models/*.jpg
+web/models/*.jpeg
+web/models/*.png
+out_replay_*.json

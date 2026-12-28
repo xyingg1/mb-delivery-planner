@@ -1,0 +1,9 @@
+﻿depot_id,name,lat,lon,dock_open,dock_close
+D1,MB Klang Depot,3.031,101.443,8:00:00 AM,6:00:00 PM
+D2,MB Shah Alam Depot,3.066,101.518,8:00:00 AM,6:00:00 PM
+D3,MB Seremban Depot,2.71,101.94,8:00:00 AM,6:00:00 PM
+D4,MB Sungai Petani Depot,5.647,100.488,8:00:00 AM,6:00:00 PM
+D5,MB Kelantan Depot,6.125,102.238,8:00:00 AM,6:00:00 PM
+D6,MB Terengganu Depot,5.33,103.141,8:00:00 AM,6:00:00 PM
+D7,MB Kuantan Depot,3.808,103.326,8:00:00 AM,6:00:00 PM
+D8,MB Johor Bahru Depot,1.493,103.741,8:00:00 AM,6:00:00 PM

@@ -1,0 +1,3 @@
+order_id,model,weight_kg,volume_m3,pickup_depot_id,drop_dealer_id,priority,ready_datetime,promised_start_datetime,promised_end_datetime
+T0501,C 200 AVA CKD W206 MY,1650,14.5,D2,hss-01,1,2027-01-11 07:00,2027-01-11 10:00,2027-01-11 12:00
+T0502,E 200 CKD W214 MY,1825,16.0,D2,ccbn-01,1,2027-01-11 07:00,2027-01-11 10:00,2027-01-11 11:00

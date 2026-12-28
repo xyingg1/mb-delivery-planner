@@ -1,0 +1,4 @@
+order_id,model,weight_kg,volume_m3,pickup_depot_id,drop_dealer_id,priority,ready_datetime,promised_start_datetime,promised_end_datetime
+T0401,C 200 AVA CKD W206 MY,1650,14.5,D2,nzw-01,1,2027-01-11 07:00,2027-01-11 10:00,2027-01-11 10:15
+T0402,E 200 CKD W214 MY,1825,16.0,D2,ccb-05,1,2027-01-11 07:00,2027-01-11 10:00,2027-01-11 10:15
+T0403,GLC 350 E 4M CKD X254 MY,2260,16.2,D2,hss-03,1,2027-01-11 07:00,2027-01-11 10:00,2027-01-11 10:15

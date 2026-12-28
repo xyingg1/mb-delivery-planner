@@ -1,0 +1,662 @@
+{
+ "event_type": "traffic_delay_replay",
+ "status": "window_violations_detected",
+ "simulation": true,
+ "source": "synthetic_traffic_replay",
+ "trigger": {
+  "trip_id": "OPT-001",
+  "truck_id": "T012",
+  "affected_stop_sequence": 2,
+  "delay_minutes": 60.0,
+  "scenario_event_time": "2026-02-04T09:21:56"
+ },
+ "original_plan_id": "OPT-20260204-D2",
+ "approval_required": true,
+ "applied": false,
+ "completed_stops_preserved": [],
+ "updated_stops": [
+  {
+   "stop_sequence": 1,
+   "dealer_id": "ccb-04",
+   "order_ids": [
+    "O004999",
+    "O005000"
+   ],
+   "planned_eta": "2026-02-04T09:30:00",
+   "updated_eta": "2026-02-04T09:30:00",
+   "arrival_eta": "2026-02-04T09:29:59",
+   "late_order_ids": [],
+   "risk_pct": 0.0,
+   "risk_flag": "green"
+  },
+  {
+   "stop_sequence": 2,
+   "dealer_id": "hss-04",
+   "order_ids": [
+    "O004995"
+   ],
+   "planned_eta": "2026-02-04T10:02:16",
+   "updated_eta": "2026-02-04T11:02:16",
+   "arrival_eta": "2026-02-04T11:02:16",
+   "late_order_ids": [],
+   "risk_pct": 51.0,
+   "risk_flag": "amber"
+  },
+  {
+   "stop_sequence": 3,
+   "dealer_id": "ccb-05",
+   "order_ids": [
+    "O005001"
+   ],
+   "planned_eta": "2026-02-04T10:34:56",
+   "updated_eta": "2026-02-04T11:34:56",
+   "arrival_eta": "2026-02-04T11:34:56",
+   "late_order_ids": [
+    "O005001"
+   ],
+   "risk_pct": 107.0,
+   "risk_flag": "red"
+  },
+  {
+   "stop_sequence": 4,
+   "dealer_id": "hss-05",
+   "order_ids": [
+    "O004996"
+   ],
+   "planned_eta": "2026-02-04T11:07:58",
+   "updated_eta": "2026-02-04T12:07:58",
+   "arrival_eta": "2026-02-04T12:07:58",
+   "late_order_ids": [
+    "O004996"
+   ],
+   "risk_pct": 166.5,
+   "risk_flag": "red"
+  },
+  {
+   "stop_sequence": 5,
+   "dealer_id": "hss-06",
+   "order_ids": [
+    "O004997"
+   ],
+   "planned_eta": "2026-02-04T11:43:35",
+   "updated_eta": "2026-02-04T12:43:35",
+   "arrival_eta": "2026-02-04T12:43:35",
+   "late_order_ids": [],
+   "risk_pct": 48.6,
+   "risk_flag": "green"
+  }
+ ],
+ "comparison": {
+  "original_cost_rm": 1423.42,
+  "proposed_cost_rm": 1462.02,
+  "incremental_cost_rm": 38.6,
+  "cost_note": "Rescue truck priced at its fixed fee + km rate; dealer goodwill costs not modelled.",
+  "original_on_time_coverage_pct": 100.0,
+  "proposed_on_time_coverage_pct": 83.33,
+  "late_orders": 2,
+  "revised_return_eta": "2026-02-04T13:26:20"
+ },
+ "unresolved_orders": [
+  "O005001"
+ ],
+ "other_violations": [],
+ "recovery_options": [
+  {
+   "option": "resequence",
+   "description": "Change the order of the remaining stops: hss-05 \u2192 ccb-05 \u2192 hss-06",
+   "late_order_ids": [
+    "O005001"
+   ],
+   "late_orders": 1,
+   "late_minutes": 44.5,
+   "proposed_cost_rm": 1462.02,
+   "incremental_cost_rm": 38.6,
+   "trips": [
+    "OPT-001"
+   ],
+   "feasible": true
+  },
+  {
+   "option": "keep_and_notify",
+   "description": "Keep the route; send dealers the new ETA.",
+   "late_order_ids": [
+    "O005001",
+    "O004996"
+   ],
+   "late_orders": 2,
+   "late_minutes": 27.9,
+   "proposed_cost_rm": 1423.42,
+   "incremental_cost_rm": 0.0,
+   "trips": [
+    "OPT-001"
+   ],
+   "feasible": true
+  },
+  {
+   "option": "standby_truck_transfer",
+   "description": "Send T025 (LP-C) to hss-04; transfer the cars for ccb-05 (30 min) and deliver them.",
+   "late_order_ids": [
+    "O004996",
+    "O005001"
+   ],
+   "late_orders": 2,
+   "late_minutes": 57.4,
+   "proposed_cost_rm": 2813.49,
+   "incremental_cost_rm": 1390.07,
+   "trips": [
+    "OPT-001",
+    "T025"
+   ],
+   "feasible": true
+  }
+ ],
+ "recommended_option": "resequence",
+ "dealer_notifications": [
+  {
+   "dealer_id": "hss-04",
+   "order_ids": [
+    "O004995"
+   ],
+   "message": "Delivery now expected 11:02 (planned 10:02)."
+  },
+  {
+   "dealer_id": "ccb-05",
+   "order_ids": [
+    "O005001"
+   ],
+   "message": "Delivery now expected 11:34 (planned 10:34)."
+  },
+  {
+   "dealer_id": "hss-05",
+   "order_ids": [
+    "O004996"
+   ],
+   "message": "Delivery now expected 12:07 (planned 11:07)."
+  },
+  {
+   "dealer_id": "hss-06",
+   "order_ids": [
+    "O004997"
+   ],
+   "message": "Delivery now expected 12:43 (planned 11:43)."
+  }
+ ],
+ "proposed_plan": {
+  "schema_version": "1.1",
+  "sample_type": "optimised_plan",
+  "scenario": {
+   "name": "Route optimisation",
+   "date": "2026-02-04",
+   "depot_id": "D2",
+   "input_file": "orders.csv"
+  },
+  "plan_id": "OPT-20260204-D2",
+  "plan_status": "draft",
+  "currency": "MYR",
+  "constraints_note": "Distance model and supplied truck capacities; truck-model compatibility unconfirmed.",
+  "metrics": {
+   "requested_orders": 6,
+   "assigned_orders": 6,
+   "unassigned_orders": 0,
+   "trucks_used": 1,
+   "dealers_served": 5,
+   "total_distance_km": 78.12,
+   "total_cost_rm": 1423.42,
+   "on_time_coverage_pct": 100.0,
+   "hard_violations": 0,
+   "cars_per_trip": 6.0,
+   "avg_slot_utilization_pct": 85.71,
+   "total_waiting_minutes": 0.0,
+   "min_delay_buffer_minutes": 36.03,
+   "cost_per_car_rm": 237.24
+  },
+  "pricing_comparison": {
+   "zone_tariff_reference": {
+    "cost_rm": 7375.0,
+    "trucks_used": 5,
+    "distance_km": 238.85,
+    "fixed_cost_rm": 6050.0,
+    "variable_cost_rm": 1325.0,
+    "toll_rm": 0.0,
+    "minimum_adjustment_rm": 0.0,
+    "route_breakdown": [
+     {
+      "trip_id": "BASE-001",
+      "truck_id": "T040",
+      "distance_km": 60.134,
+      "fixed_rm": 1250.0,
+      "variable_rm": 350.0,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1600.0
+     },
+     {
+      "trip_id": "BASE-002",
+      "truck_id": "T012",
+      "distance_km": 63.595,
+      "fixed_rm": 1150.0,
+      "variable_rm": 350.0,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1500.0
+     },
+     {
+      "trip_id": "BASE-003",
+      "truck_id": "T028",
+      "distance_km": 39.937,
+      "fixed_rm": 1150.0,
+      "variable_rm": 175.0,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1325.0
+     },
+     {
+      "trip_id": "BASE-004",
+      "truck_id": "T054",
+      "distance_km": 16.928,
+      "fixed_rm": 1350.0,
+      "variable_rm": 100.0,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1450.0
+     },
+     {
+      "trip_id": "BASE-005",
+      "truck_id": "T025",
+      "distance_km": 58.258,
+      "fixed_rm": 1150.0,
+      "variable_rm": 350.0,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1500.0
+     }
+    ],
+    "plan_id": "REFERENCE",
+    "assigned_orders": 6,
+    "requested_orders": 6,
+    "on_time_coverage_pct": 100.0,
+    "hard_violations": 0
+   },
+   "per_km_reference": {
+    "cost_rm": 6950.92,
+    "trucks_used": 5,
+    "distance_km": 238.85,
+    "fixed_cost_rm": 6050.0,
+    "variable_cost_rm": 900.92,
+    "toll_rm": 0.0,
+    "minimum_adjustment_rm": 0.0,
+    "route_breakdown": [
+     {
+      "trip_id": "BASE-001",
+      "truck_id": "T040",
+      "distance_km": 60.134,
+      "fixed_rm": 1250.0,
+      "variable_rm": 210.47,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1460.47
+     },
+     {
+      "trip_id": "BASE-002",
+      "truck_id": "T012",
+      "distance_km": 63.595,
+      "fixed_rm": 1150.0,
+      "variable_rm": 222.58,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1372.58
+     },
+     {
+      "trip_id": "BASE-003",
+      "truck_id": "T028",
+      "distance_km": 39.937,
+      "fixed_rm": 1150.0,
+      "variable_rm": 163.74,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1313.74
+     },
+     {
+      "trip_id": "BASE-004",
+      "truck_id": "T054",
+      "distance_km": 16.928,
+      "fixed_rm": 1350.0,
+      "variable_rm": 71.1,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1421.1
+     },
+     {
+      "trip_id": "BASE-005",
+      "truck_id": "T025",
+      "distance_km": 58.258,
+      "fixed_rm": 1150.0,
+      "variable_rm": 233.03,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1383.03
+     }
+    ],
+    "plan_id": "REFERENCE",
+    "assigned_orders": 6,
+    "requested_orders": 6,
+    "on_time_coverage_pct": 100.0,
+    "hard_violations": 0
+   },
+   "per_km_optimised": {
+    "cost_rm": 1423.42,
+    "trucks_used": 1,
+    "distance_km": 78.12,
+    "fixed_cost_rm": 1150.0,
+    "variable_cost_rm": 273.42,
+    "toll_rm": 0.0,
+    "minimum_adjustment_rm": 0.0,
+    "route_breakdown": [
+     {
+      "trip_id": "OPT-001",
+      "truck_id": "T012",
+      "distance_km": 78.121,
+      "fixed_rm": 1150.0,
+      "variable_rm": 273.42,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1423.42
+     }
+    ],
+    "plan_id": "OPTIMISED",
+    "assigned_orders": 6,
+    "requested_orders": 6,
+    "on_time_coverage_pct": 100.0,
+    "hard_violations": 0
+   },
+   "zone_tariff_optimised": {
+    "cost_rm": 1500.0,
+    "trucks_used": 1,
+    "distance_km": 78.12,
+    "fixed_cost_rm": 1150.0,
+    "variable_cost_rm": 350.0,
+    "toll_rm": 0.0,
+    "minimum_adjustment_rm": 0.0,
+    "route_breakdown": [
+     {
+      "trip_id": "OPT-001",
+      "truck_id": "T012",
+      "distance_km": 78.121,
+      "fixed_rm": 1150.0,
+      "variable_rm": 350.0,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "total_rm": 1500.0
+     }
+    ],
+    "plan_id": "OPTIMISED",
+    "assigned_orders": 6,
+    "requested_orders": 6,
+    "on_time_coverage_pct": 100.0,
+    "hard_violations": 0
+   },
+   "rate_slider_supported": true,
+   "rate_multiplier": 1.0,
+   "matched_assigned_orders": true,
+   "zone_tariff_basis": "illustrative_bands_round_trip_km",
+   "note": "Zone tariffs are illustrative assumptions, not actual carrier quotations. Fixed fees apply once per truck route. Tolls and minimum charges are excluded in all cases. Rate multiplier reprices fixed routes; the optimiser must be rerun to change assignments.",
+   "routing_savings_rm": 5527.5,
+   "routing_savings_pct": 79.52,
+   "tariff_change_rm": 424.08,
+   "total_zone_to_optimised_rm": 5951.58,
+   "break_even_rm_per_km": 79.68,
+   "average_rm_per_km_optimised": 3.5,
+   "reference_unassigned_orders": 0
+  },
+  "trips": [
+   {
+    "trip_id": "OPT-001",
+    "truck_id": "T012",
+    "carrier": "LP-B",
+    "truck_type": "open_car_carrier",
+    "depot_id": "D2",
+    "stops": [
+     {
+      "stop_sequence": 1,
+      "dealer_id": "ccb-04",
+      "dealer_location": "Glenmarie",
+      "order_ids": [
+       "O004999",
+       "O005000"
+      ],
+      "arrival_eta": "2026-02-04T09:29:59",
+      "planned_eta": "2026-02-04T09:30:00",
+      "service_start": "2026-02-04T09:30:00",
+      "service_end_eta": "2026-02-04T09:50:00",
+      "waiting_minutes": 0.01,
+      "promised_windows": [
+       {
+        "order_id": "O004999",
+        "start": "2026-02-04T09:30:00",
+        "end": "2026-02-04T11:00:00"
+       },
+       {
+        "order_id": "O005000",
+        "start": "2026-02-04T09:30:00",
+        "end": "2026-02-04T11:00:00"
+       }
+      ],
+      "window_slack_minutes": 90.0,
+      "updated_eta": "2026-02-04T09:30:00",
+      "eta_source": "simulated_traffic_replay",
+      "last_update_time": "2026-02-04T09:21:56",
+      "risk_pct": null,
+      "risk_flag": null,
+      "status": "recovery_proposed"
+     },
+     {
+      "stop_sequence": 2,
+      "dealer_id": "hss-04",
+      "dealer_location": "Kinrara",
+      "order_ids": [
+       "O004995"
+      ],
+      "arrival_eta": "2026-02-04T11:02:16",
+      "planned_eta": "2026-02-04T10:02:16",
+      "service_start": "2026-02-04T11:02:16",
+      "service_end_eta": "2026-02-04T11:22:16",
+      "waiting_minutes": 0.0,
+      "promised_windows": [
+       {
+        "order_id": "O004995",
+        "start": "2026-02-04T09:15:00",
+        "end": "2026-02-04T12:00:00"
+       }
+      ],
+      "window_slack_minutes": 117.73,
+      "updated_eta": "2026-02-04T11:02:16",
+      "eta_source": "simulated_traffic_replay",
+      "last_update_time": "2026-02-04T09:21:56",
+      "risk_pct": null,
+      "risk_flag": null,
+      "status": "recovery_proposed"
+     },
+     {
+      "stop_sequence": 3,
+      "dealer_id": "ccb-05",
+      "dealer_location": "Cheras",
+      "order_ids": [
+       "O005001"
+      ],
+      "arrival_eta": "2026-02-04T11:34:56",
+      "planned_eta": "2026-02-04T10:34:56",
+      "service_start": "2026-02-04T11:34:56",
+      "service_end_eta": "2026-02-04T11:59:56",
+      "waiting_minutes": 0.0,
+      "promised_windows": [
+       {
+        "order_id": "O005001",
+        "start": "2026-02-04T09:01:00",
+        "end": "2026-02-04T11:31:00"
+       }
+      ],
+      "window_slack_minutes": 56.06,
+      "updated_eta": "2026-02-04T11:34:56",
+      "eta_source": "simulated_traffic_replay",
+      "last_update_time": "2026-02-04T09:21:56",
+      "risk_pct": null,
+      "risk_flag": null,
+      "status": "recovery_proposed"
+     },
+     {
+      "stop_sequence": 4,
+      "dealer_id": "hss-05",
+      "dealer_location": "Kuala Lumpur (Jalan Sultan Ismail)",
+      "order_ids": [
+       "O004996"
+      ],
+      "arrival_eta": "2026-02-04T12:07:58",
+      "planned_eta": "2026-02-04T11:07:58",
+      "service_start": "2026-02-04T12:07:58",
+      "service_end_eta": "2026-02-04T12:37:58",
+      "waiting_minutes": 0.0,
+      "promised_windows": [
+       {
+        "order_id": "O004996",
+        "start": "2026-02-04T08:59:00",
+        "end": "2026-02-04T11:44:00"
+       }
+      ],
+      "window_slack_minutes": 36.03,
+      "updated_eta": "2026-02-04T12:07:58",
+      "eta_source": "simulated_traffic_replay",
+      "last_update_time": "2026-02-04T09:21:56",
+      "risk_pct": null,
+      "risk_flag": null,
+      "status": "recovery_proposed"
+     },
+     {
+      "stop_sequence": 5,
+      "dealer_id": "hss-06",
+      "dealer_location": "Jalan Ipoh",
+      "order_ids": [
+       "O004997"
+      ],
+      "arrival_eta": "2026-02-04T12:43:35",
+      "planned_eta": "2026-02-04T11:43:35",
+      "service_start": "2026-02-04T12:43:35",
+      "service_end_eta": "2026-02-04T12:58:35",
+      "waiting_minutes": 0.0,
+      "promised_windows": [
+       {
+        "order_id": "O004997",
+        "start": "2026-02-04T11:17:00",
+        "end": "2026-02-04T13:47:00"
+       }
+      ],
+      "window_slack_minutes": 123.4,
+      "updated_eta": "2026-02-04T12:43:35",
+      "eta_source": "simulated_traffic_replay",
+      "last_update_time": "2026-02-04T09:21:56",
+      "risk_pct": null,
+      "risk_flag": null,
+      "status": "recovery_proposed"
+     }
+    ],
+    "loading_start": "2026-02-04T08:51:56",
+    "departure_time": "2026-02-04T09:21:56",
+    "return_eta": "2026-02-04T13:26:20",
+    "total_distance_km": 78.12115438374725,
+    "cost": {
+     "currency": "MYR",
+     "fixed_rm": 1150.0,
+     "distance_rm": 273.4240403431154,
+     "total_rm": 1423.4240403431154,
+     "rate_rm_per_km": 3.5
+    },
+    "capacity": {
+     "cars_loaded": 6,
+     "max_units": 7,
+     "weight_kg": 12500.0,
+     "volume_m3": 100.15,
+     "slot_utilization_pct": 85.71428571428571,
+     "weight_utilization_pct": 50.0,
+     "volume_utilization_pct": 57.23
+    },
+    "route_minutes": 184.4,
+    "delay_buffer_minutes": 36.03,
+    "status": "planned"
+   }
+  ],
+  "unassigned": [],
+  "unassigned_orders": [],
+  "solver": [
+   {
+    "solver_status": 0,
+    "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "solver_optimal": true,
+    "depot_id": "D2",
+    "candidate_routes": 610,
+    "solve_seconds": 0.047,
+    "mip_gap": 0.0
+   }
+  ],
+  "assumptions": {
+   "distance_model": "haversine_x_1.3",
+   "road_factor": 1.3,
+   "speed_kmh": 63.0,
+   "loading_minutes": 30.0,
+   "fixed_cost_per_route": true,
+   "truck_route_limit_per_day": 1,
+   "dealer_orders_batched": true,
+   "max_dealer_stops_per_route": null,
+   "unload_time_basis": "per_stop_dealer_unload_minutes",
+   "service_must_finish_before_dealer_close": true,
+   "truck_model_compatibility": "not_verified",
+   "tolls": "not_included",
+   "weather_traffic": "scenario_or_live_adapter",
+   "zone_tariff_mode": "illustrative",
+   "min_delay_buffer_multi_stop_minutes": 30.0,
+   "excluded_trucks": [],
+   "closed_carrier_models": [],
+   "travel_adjustments": {
+    "speed_factor": {},
+    "detour_factor": {},
+    "live_leg_overrides": 0
+   }
+  },
+  "monitoring": {
+   "mock_dispatch_allowed": true,
+   "approved_at": null,
+   "dispatched_at": null,
+   "delivery_confirmations": [],
+   "recovery_proposal": null
+  },
+  "data_provenance": {
+   "orders": "orders.csv",
+   "routes": "set-partitioning optimiser (HiGHS)",
+   "traffic": "not integrated (distance model)",
+   "weather": "not integrated"
+  },
+  "validation": {
+   "hard_violations": 0,
+   "violations": [],
+   "checks": [
+    "each order once",
+    "truck once and at its depot",
+    "units/kg/m3 capacity",
+    "cars ready before loading",
+    "loading 30 min, dock hours",
+    "travel-time ETAs",
+    "promised windows",
+    "dealer receiving hours",
+    "unload minutes",
+    "truck hours and max route minutes",
+    "distance and cost recomputed",
+    "closed-carrier rule (when switched on)"
+   ]
+  },
+  "explanation": [
+   "MB Shah Alam Depot, 2026-02-04: 6 of 6 cars planned on 1 truck(s), 78 km, RM 1,423.42.",
+   "One truck per dealer (today's practice) would need 5 trucks and RM 6,950.92; the plan saves RM 5,527.50 (79.5%).",
+   "T012 (LP-B, open car carrier, 6/7 slots): loads 08:51, leaves 09:21, Glenmarie \u2192 Kinrara \u2192 Cheras \u2192 Kuala Lumpur (Jalan Sultan Ismail) \u2192 Jalan Ipoh, back 12:26. Chosen as the lowest total cost for this group of stops. It can leave up to 36 min late and still meet every window.",
+   "Independent check: every rule passed (capacity, readiness, windows, dealer hours, truck hours, cost)."
+  ]
+ },
+ "note": "Offline simulated delay, not live traffic. Changes are a proposal only; dispatcher approval is required. Recovery options (re-sequence, standby truck) are listed but never applied automatically. Times are scenario timestamps."
+}

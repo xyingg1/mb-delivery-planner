@@ -1,0 +1,674 @@
+{
+  "schema_version": "1.0",
+  "sample_type": "optimised_plan",
+  "scenario": {
+    "name": "Route optimisation",
+    "date": "2026-02-04",
+    "depot_id": "D2",
+    "input_file": "demo_D2_2026-02-04.csv"
+  },
+  "plan_id": "OPT-20260204",
+  "plan_status": "draft",
+  "currency": "MYR",
+  "constraints_note": "Scenario distance model and supplied truck capacities; truck-model compatibility unconfirmed.",
+  "metrics": {
+    "requested_orders": 6,
+    "assigned_orders": 6,
+    "unassigned_orders": 0,
+    "trucks_used": 2,
+    "dealers_served": 5,
+    "total_distance_km": 93.67,
+    "total_cost_rm": 2636.31,
+    "on_time_coverage_pct": 100.0,
+    "hard_violations": 0
+  },
+  "pricing_comparison": {
+    "zone_tariff_reference": {
+      "cost_rm": 7375.0,
+      "trucks_used": 5,
+      "distance_km": 238.85,
+      "fixed_cost_rm": 6050.0,
+      "variable_cost_rm": 1325.0,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "route_breakdown": [
+        {
+          "trip_id": "BASE-001",
+          "truck_id": "T054",
+          "distance_km": 16.928,
+          "fixed_rm": 1350.0,
+          "variable_rm": 100.0,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1450.0
+        },
+        {
+          "trip_id": "BASE-002",
+          "truck_id": "T040",
+          "distance_km": 63.595,
+          "fixed_rm": 1250.0,
+          "variable_rm": 350.0,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1600.0
+        },
+        {
+          "trip_id": "BASE-003",
+          "truck_id": "T028",
+          "distance_km": 39.937,
+          "fixed_rm": 1150.0,
+          "variable_rm": 175.0,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1325.0
+        },
+        {
+          "trip_id": "BASE-004",
+          "truck_id": "T012",
+          "distance_km": 60.134,
+          "fixed_rm": 1150.0,
+          "variable_rm": 350.0,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1500.0
+        },
+        {
+          "trip_id": "BASE-005",
+          "truck_id": "T025",
+          "distance_km": 58.258,
+          "fixed_rm": 1150.0,
+          "variable_rm": 350.0,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1500.0
+        }
+      ],
+      "plan_id": "REFERENCE",
+      "assigned_orders": 6,
+      "requested_orders": 6,
+      "on_time_coverage_pct": 100.0,
+      "hard_violations": 0
+    },
+    "per_km_reference": {
+      "cost_rm": 6950.92,
+      "trucks_used": 5,
+      "distance_km": 238.85,
+      "fixed_cost_rm": 6050.0,
+      "variable_cost_rm": 900.92,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "route_breakdown": [
+        {
+          "trip_id": "BASE-001",
+          "truck_id": "T054",
+          "distance_km": 16.928,
+          "fixed_rm": 1350.0,
+          "variable_rm": 71.1,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1421.1
+        },
+        {
+          "trip_id": "BASE-002",
+          "truck_id": "T040",
+          "distance_km": 63.595,
+          "fixed_rm": 1250.0,
+          "variable_rm": 222.58,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1472.58
+        },
+        {
+          "trip_id": "BASE-003",
+          "truck_id": "T028",
+          "distance_km": 39.937,
+          "fixed_rm": 1150.0,
+          "variable_rm": 163.74,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1313.74
+        },
+        {
+          "trip_id": "BASE-004",
+          "truck_id": "T012",
+          "distance_km": 60.134,
+          "fixed_rm": 1150.0,
+          "variable_rm": 210.47,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1360.47
+        },
+        {
+          "trip_id": "BASE-005",
+          "truck_id": "T025",
+          "distance_km": 58.258,
+          "fixed_rm": 1150.0,
+          "variable_rm": 233.03,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1383.03
+        }
+      ],
+      "plan_id": "REFERENCE",
+      "assigned_orders": 6,
+      "requested_orders": 6,
+      "on_time_coverage_pct": 100.0,
+      "hard_violations": 0
+    },
+    "per_km_optimised": {
+      "cost_rm": 2636.31,
+      "trucks_used": 2,
+      "distance_km": 93.67,
+      "fixed_cost_rm": 2300.0,
+      "variable_cost_rm": 336.31,
+      "toll_rm": 0.0,
+      "minimum_adjustment_rm": 0.0,
+      "route_breakdown": [
+        {
+          "trip_id": "OPT-001",
+          "truck_id": "T012",
+          "distance_km": 76.743,
+          "fixed_rm": 1150.0,
+          "variable_rm": 268.6,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1418.6
+        },
+        {
+          "trip_id": "OPT-002",
+          "truck_id": "T025",
+          "distance_km": 16.928,
+          "fixed_rm": 1150.0,
+          "variable_rm": 67.71,
+          "toll_rm": 0.0,
+          "minimum_adjustment_rm": 0.0,
+          "total_rm": 1217.71
+        }
+      ],
+      "plan_id": "OPTIMISED",
+      "assigned_orders": 6,
+      "requested_orders": 6,
+      "on_time_coverage_pct": 100.0,
+      "hard_violations": 0
+    },
+    "rate_slider_supported": true,
+    "rate_multiplier": 1.0,
+    "matched_assigned_orders": true,
+    "zone_tariff_basis": "illustrative_bands_round_trip_km",
+    "note": "Zone tariffs are illustrative assumptions, not actual carrier quotations. Fixed fees apply once per truck route. Tolls and minimum charges are excluded in all three cases. Rate multiplier reprices fixed routes; optimiser must be explicitly rerun to change assignments.",
+    "routing_savings_rm": 4314.61,
+    "routing_savings_pct": 62.07,
+    "tariff_change_rm": 424.08,
+    "total_zone_to_optimised_rm": 4738.69,
+    "reference_unassigned_orders": 0
+  },
+  "reference_routes": [
+    {
+      "truck_id": "T054",
+      "carrier": "LP-G",
+      "truck_type": "open_car_carrier",
+      "depot_id": "D2",
+      "indices": [
+        0
+      ],
+      "stops": [
+        {
+          "stop_sequence": 1,
+          "dealer_id": "ccb-04",
+          "dealer_location": "Glenmarie",
+          "order_ids": [
+            "O004999",
+            "O005000"
+          ],
+          "arrival_eta": "2026-02-04T08:38:03",
+          "planned_eta": "2026-02-04T09:30:00",
+          "service_start": "2026-02-04T09:30:00",
+          "service_end_eta": "2026-02-04T09:50:00",
+          "waiting_minutes": 51.94,
+          "promised_windows": [
+            {
+              "order_id": "O004999",
+              "start": "2026-02-04T09:30:00",
+              "end": "2026-02-04T11:00:00"
+            },
+            {
+              "order_id": "O005000",
+              "start": "2026-02-04T09:30:00",
+              "end": "2026-02-04T11:00:00"
+            }
+          ]
+        }
+      ],
+      "departure_time": "2026-02-04T08:30:00",
+      "return_eta": "2026-02-04T09:58:03",
+      "total_distance_km": 16.927860204182124,
+      "cost": {
+        "currency": "MYR",
+        "fixed_rm": 1350.0,
+        "distance_rm": 71.09701285756492,
+        "total_rm": 1421.097012857565
+      },
+      "capacity": {
+        "cars_loaded": 2,
+        "weight_kg": 4490.0,
+        "volume_m3": 35.33,
+        "slot_utilization_pct": 28.571428571428573
+      },
+      "route_minutes": 88.06,
+      "trip_id": "BASE-001"
+    },
+    {
+      "truck_id": "T040",
+      "carrier": "LP-E",
+      "truck_type": "open_car_carrier",
+      "depot_id": "D2",
+      "indices": [
+        1
+      ],
+      "stops": [
+        {
+          "stop_sequence": 1,
+          "dealer_id": "ccb-05",
+          "dealer_location": "Cheras",
+          "order_ids": [
+            "O005001"
+          ],
+          "arrival_eta": "2026-02-04T09:00:17",
+          "planned_eta": "2026-02-04T09:01:00",
+          "service_start": "2026-02-04T09:01:00",
+          "service_end_eta": "2026-02-04T09:26:00",
+          "waiting_minutes": 0.72,
+          "promised_windows": [
+            {
+              "order_id": "O005001",
+              "start": "2026-02-04T09:01:00",
+              "end": "2026-02-04T11:31:00"
+            }
+          ]
+        }
+      ],
+      "departure_time": "2026-02-04T08:30:00",
+      "return_eta": "2026-02-04T09:56:17",
+      "total_distance_km": 63.595158254437074,
+      "cost": {
+        "currency": "MYR",
+        "fixed_rm": 1250.0,
+        "distance_rm": 222.58305389052975,
+        "total_rm": 1472.5830538905298
+      },
+      "capacity": {
+        "cars_loaded": 1,
+        "weight_kg": 1695.0,
+        "volume_m3": 14.43,
+        "slot_utilization_pct": 12.5
+      },
+      "route_minutes": 86.28,
+      "trip_id": "BASE-002"
+    },
+    {
+      "truck_id": "T028",
+      "carrier": "LP-C",
+      "truck_type": "open_car_carrier",
+      "depot_id": "D2",
+      "indices": [
+        2
+      ],
+      "stops": [
+        {
+          "stop_sequence": 1,
+          "dealer_id": "hss-04",
+          "dealer_location": "Kinrara",
+          "order_ids": [
+            "O004995"
+          ],
+          "arrival_eta": "2026-02-04T08:49:01",
+          "planned_eta": "2026-02-04T09:15:00",
+          "service_start": "2026-02-04T09:15:00",
+          "service_end_eta": "2026-02-04T09:35:00",
+          "waiting_minutes": 25.98,
+          "promised_windows": [
+            {
+              "order_id": "O004995",
+              "start": "2026-02-04T09:15:00",
+              "end": "2026-02-04T12:00:00"
+            }
+          ]
+        }
+      ],
+      "departure_time": "2026-02-04T08:30:00",
+      "return_eta": "2026-02-04T09:54:01",
+      "total_distance_km": 39.936929476660104,
+      "cost": {
+        "currency": "MYR",
+        "fixed_rm": 1150.0,
+        "distance_rm": 163.74141085430642,
+        "total_rm": 1313.7414108543064
+      },
+      "capacity": {
+        "cars_loaded": 1,
+        "weight_kg": 1825.0,
+        "volume_m3": 15.06,
+        "slot_utilization_pct": 12.5
+      },
+      "route_minutes": 84.02,
+      "trip_id": "BASE-003"
+    },
+    {
+      "truck_id": "T012",
+      "carrier": "LP-B",
+      "truck_type": "open_car_carrier",
+      "depot_id": "D2",
+      "indices": [
+        3
+      ],
+      "stops": [
+        {
+          "stop_sequence": 1,
+          "dealer_id": "hss-05",
+          "dealer_location": "Kuala Lumpur (Jalan Sultan Ismail)",
+          "order_ids": [
+            "O004996"
+          ],
+          "arrival_eta": "2026-02-04T08:58:38",
+          "planned_eta": "2026-02-04T08:59:00",
+          "service_start": "2026-02-04T08:59:00",
+          "service_end_eta": "2026-02-04T09:29:00",
+          "waiting_minutes": 0.36,
+          "promised_windows": [
+            {
+              "order_id": "O004996",
+              "start": "2026-02-04T08:59:00",
+              "end": "2026-02-04T11:44:00"
+            }
+          ]
+        }
+      ],
+      "departure_time": "2026-02-04T08:30:00",
+      "return_eta": "2026-02-04T09:57:38",
+      "total_distance_km": 60.13396650220248,
+      "cost": {
+        "currency": "MYR",
+        "fixed_rm": 1150.0,
+        "distance_rm": 210.46888275770868,
+        "total_rm": 1360.4688827577088
+      },
+      "capacity": {
+        "cars_loaded": 1,
+        "weight_kg": 2230.0,
+        "volume_m3": 19.13,
+        "slot_utilization_pct": 14.285714285714286
+      },
+      "route_minutes": 87.64,
+      "trip_id": "BASE-004"
+    },
+    {
+      "truck_id": "T025",
+      "carrier": "LP-C",
+      "truck_type": "open_car_carrier",
+      "depot_id": "D2",
+      "indices": [
+        4
+      ],
+      "stops": [
+        {
+          "stop_sequence": 1,
+          "dealer_id": "hss-06",
+          "dealer_location": "Jalan Ipoh",
+          "order_ids": [
+            "O004997"
+          ],
+          "arrival_eta": "2026-02-04T09:57:44",
+          "planned_eta": "2026-02-04T11:17:00",
+          "service_start": "2026-02-04T11:17:00",
+          "service_end_eta": "2026-02-04T11:32:00",
+          "waiting_minutes": 79.26,
+          "promised_windows": [
+            {
+              "order_id": "O004997",
+              "start": "2026-02-04T11:17:00",
+              "end": "2026-02-04T13:47:00"
+            }
+          ]
+        }
+      ],
+      "departure_time": "2026-02-04T09:30:00",
+      "return_eta": "2026-02-04T11:59:44",
+      "total_distance_km": 58.25773682174809,
+      "cost": {
+        "currency": "MYR",
+        "fixed_rm": 1150.0,
+        "distance_rm": 233.03094728699236,
+        "total_rm": 1383.0309472869924
+      },
+      "capacity": {
+        "cars_loaded": 1,
+        "weight_kg": 2260.0,
+        "volume_m3": 16.2,
+        "slot_utilization_pct": 12.5
+      },
+      "route_minutes": 149.74,
+      "trip_id": "BASE-005"
+    }
+  ],
+  "trips": [
+    {
+      "truck_id": "T012",
+      "carrier": "LP-B",
+      "truck_type": "open_car_carrier",
+      "depot_id": "D2",
+      "stops": [
+        {
+          "stop_sequence": 1,
+          "dealer_id": "hss-04",
+          "dealer_location": "Kinrara",
+          "order_ids": [
+            "O004995"
+          ],
+          "arrival_eta": "2026-02-04T08:49:01",
+          "planned_eta": "2026-02-04T09:15:00",
+          "service_start": "2026-02-04T09:15:00",
+          "service_end_eta": "2026-02-04T09:35:00",
+          "waiting_minutes": 25.98,
+          "promised_windows": [
+            {
+              "order_id": "O004995",
+              "start": "2026-02-04T09:15:00",
+              "end": "2026-02-04T12:00:00"
+            }
+          ],
+          "updated_eta": null,
+          "eta_source": "v2_scenario_estimate",
+          "last_update_time": null,
+          "risk_pct": null,
+          "risk_flag": null,
+          "status": "planned"
+        },
+        {
+          "stop_sequence": 2,
+          "dealer_id": "ccb-05",
+          "dealer_location": "Cheras",
+          "order_ids": [
+            "O005001"
+          ],
+          "arrival_eta": "2026-02-04T09:47:40",
+          "planned_eta": "2026-02-04T09:47:40",
+          "service_start": "2026-02-04T09:47:40",
+          "service_end_eta": "2026-02-04T10:12:40",
+          "waiting_minutes": 0.0,
+          "promised_windows": [
+            {
+              "order_id": "O005001",
+              "start": "2026-02-04T09:01:00",
+              "end": "2026-02-04T11:31:00"
+            }
+          ],
+          "updated_eta": null,
+          "eta_source": "v2_scenario_estimate",
+          "last_update_time": null,
+          "risk_pct": null,
+          "risk_flag": null,
+          "status": "planned"
+        },
+        {
+          "stop_sequence": 3,
+          "dealer_id": "hss-05",
+          "dealer_location": "Kuala Lumpur (Jalan Sultan Ismail)",
+          "order_ids": [
+            "O004996"
+          ],
+          "arrival_eta": "2026-02-04T10:20:42",
+          "planned_eta": "2026-02-04T10:20:42",
+          "service_start": "2026-02-04T10:20:42",
+          "service_end_eta": "2026-02-04T10:50:42",
+          "waiting_minutes": 0.0,
+          "promised_windows": [
+            {
+              "order_id": "O004996",
+              "start": "2026-02-04T08:59:00",
+              "end": "2026-02-04T11:44:00"
+            }
+          ],
+          "updated_eta": null,
+          "eta_source": "v2_scenario_estimate",
+          "last_update_time": null,
+          "risk_pct": null,
+          "risk_flag": null,
+          "status": "planned"
+        },
+        {
+          "stop_sequence": 4,
+          "dealer_id": "hss-06",
+          "dealer_location": "Jalan Ipoh",
+          "order_ids": [
+            "O004997"
+          ],
+          "arrival_eta": "2026-02-04T10:56:19",
+          "planned_eta": "2026-02-04T11:17:00",
+          "service_start": "2026-02-04T11:17:00",
+          "service_end_eta": "2026-02-04T11:32:00",
+          "waiting_minutes": 20.67,
+          "promised_windows": [
+            {
+              "order_id": "O004997",
+              "start": "2026-02-04T11:17:00",
+              "end": "2026-02-04T13:47:00"
+            }
+          ],
+          "updated_eta": null,
+          "eta_source": "v2_scenario_estimate",
+          "last_update_time": null,
+          "risk_pct": null,
+          "risk_flag": null,
+          "status": "planned"
+        }
+      ],
+      "departure_time": "2026-02-04T08:30:00",
+      "return_eta": "2026-02-04T11:59:44",
+      "total_distance_km": 76.74292063354804,
+      "cost": {
+        "currency": "MYR",
+        "fixed_rm": 1150.0,
+        "distance_rm": 268.60022221741815,
+        "total_rm": 1418.6002222174181
+      },
+      "capacity": {
+        "cars_loaded": 4,
+        "weight_kg": 8010.0,
+        "volume_m3": 64.82,
+        "slot_utilization_pct": 57.142857142857146
+      },
+      "route_minutes": 209.74,
+      "trip_id": "OPT-001",
+      "status": "planned"
+    },
+    {
+      "truck_id": "T025",
+      "carrier": "LP-C",
+      "truck_type": "open_car_carrier",
+      "depot_id": "D2",
+      "stops": [
+        {
+          "stop_sequence": 1,
+          "dealer_id": "ccb-04",
+          "dealer_location": "Glenmarie",
+          "order_ids": [
+            "O004999",
+            "O005000"
+          ],
+          "arrival_eta": "2026-02-04T09:38:03",
+          "planned_eta": "2026-02-04T09:38:03",
+          "service_start": "2026-02-04T09:38:03",
+          "service_end_eta": "2026-02-04T09:58:03",
+          "waiting_minutes": 0.0,
+          "promised_windows": [
+            {
+              "order_id": "O004999",
+              "start": "2026-02-04T09:30:00",
+              "end": "2026-02-04T11:00:00"
+            },
+            {
+              "order_id": "O005000",
+              "start": "2026-02-04T09:30:00",
+              "end": "2026-02-04T11:00:00"
+            }
+          ],
+          "updated_eta": null,
+          "eta_source": "v2_scenario_estimate",
+          "last_update_time": null,
+          "risk_pct": null,
+          "risk_flag": null,
+          "status": "planned"
+        }
+      ],
+      "departure_time": "2026-02-04T09:30:00",
+      "return_eta": "2026-02-04T10:06:07",
+      "total_distance_km": 16.927860204182124,
+      "cost": {
+        "currency": "MYR",
+        "fixed_rm": 1150.0,
+        "distance_rm": 67.7114408167285,
+        "total_rm": 1217.7114408167286
+      },
+      "capacity": {
+        "cars_loaded": 2,
+        "weight_kg": 4490.0,
+        "volume_m3": 35.33,
+        "slot_utilization_pct": 25.0
+      },
+      "route_minutes": 36.12,
+      "trip_id": "OPT-002",
+      "status": "planned"
+    }
+  ],
+  "unassigned": [],
+  "solver": [
+    {
+      "solver_status": 0,
+      "solver_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "solver_optimal": true,
+      "depot_id": "D2",
+      "candidate_routes": 600
+    }
+  ],
+  "assumptions": {
+    "distance_model": "haversine_x_1.3",
+    "speed_kmh": 63,
+    "loading_minutes": 30,
+    "fixed_cost_per_route": true,
+    "truck_route_limit_per_day": 1,
+    "dealer_orders_batched": true,
+    "max_dealer_stops_per_route": 4,
+    "truck_model_compatibility": "not_verified",
+    "tolls": "not_included",
+    "weather_traffic": "not_included",
+    "zone_tariff_mode": "illustrative"
+  },
+  "unassigned_orders": [],
+  "monitoring": {
+    "mock_dispatch_allowed": true,
+    "approved_at": null,
+    "dispatched_at": null,
+    "delivery_confirmations": [],
+    "recovery_proposal": null
+  }
+}

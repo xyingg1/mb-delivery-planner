@@ -1,0 +1,51 @@
+{
+ "event_type": "truck_breakdown",
+ "simulation": true,
+ "approval_required": true,
+ "applied": false,
+ "trigger": {
+  "trip_id": "OPT-001",
+  "truck_id": "T012",
+  "event_time": "2026-02-04T10:30:00"
+ },
+ "original_plan_id": "OPT-20260204-D2",
+ "completed_stops_preserved": [
+  1,
+  2
+ ],
+ "status": "recovery_proposed",
+ "recovery_options": [
+  {
+   "option": "standby_truck_rescue",
+   "description": "Send T025 to hss-04, transfer 3 car(s), deliver ccb-05 \u2192 hss-05 \u2192 hss-06",
+   "late_order_ids": [
+    "O005001",
+    "O004996"
+   ],
+   "late_orders": 2,
+   "late_minutes": 51.4,
+   "proposed_cost_rm": 2681.68,
+   "incremental_cost_rm": 1258.26,
+   "trips": [
+    "T025"
+   ],
+   "feasible": true
+  },
+  {
+   "option": "hold_and_rebook",
+   "description": "Hold the cars and agree new dates with the dealers.",
+   "late_order_ids": [
+    "O005001",
+    "O004996",
+    "O004997"
+   ],
+   "late_orders": 3,
+   "late_minutes": 0.0,
+   "proposed_cost_rm": 1423.42,
+   "incremental_cost_rm": 0.0,
+   "trips": [],
+   "feasible": true
+  }
+ ],
+ "recommended_option": "standby_truck_rescue"
+}
